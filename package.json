@@ -36,17 +36,5 @@
   "homepage": "https://github.com/gpujs/matrix-log.js#readme",
   "devDependencies": {
     "jest": "^30.4.2"
-  },
-  "overrides": {
-    "jest-config": {
-      "glob": "^14.0.6"
-    },
-    "jest-runtime": {
-      "glob": "^14.0.6"
-    },
-    "@jest/reporters": {
-      "glob": "^14.0.6"
-    },
-    "minimatch@^9.0.0": "^11.0.8"
   }
 }
